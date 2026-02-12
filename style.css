@@ -1,0 +1,264 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background: #050505;
+    color: white;
+    line-height: 1.6;
+}
+
+.hero {
+    padding: 40px 20px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://sweet-escort.org/wp-content/uploads/2023/06/devushka-zhenshchina-blondinka-svetlovolosaia-seksualnaia-11.jpg') center/cover;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #ffc72c;
+}
+
+.hero p {
+    font-size: 16px;
+    opacity: 0.9;
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.telegram-contact {
+    display: inline-block;
+    background: #ff0055;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: transform 0.3s;
+}
+
+.telegram-contact:hover {
+    transform: scale(1.05);
+    background: #ff3366;
+}
+
+.become-model-btn {
+    display: inline-block;
+    background: #333;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-left: 10px;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.become-model-btn:hover {
+    transform: scale(1.05);
+    background: #444;
+    /*transform: translateY(-1px);*/
+}
+
+.description {
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.description h2 {
+    color: #ffc72c;
+    margin: 25px 0 15px;
+    font-size: 22px;
+}
+
+.description h2:first-child {
+    margin-top: 0;
+}
+
+.description p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.description ul {
+    margin: 15px 0 15px 20px;
+    opacity: 0.9;
+}
+
+.description li {
+    margin-bottom: 8px;
+}
+
+.girls {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.girl {
+    background: #111;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+    border: 1px solid #222;
+}
+
+.girl:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(255,199,44,0.1);
+}
+
+.girl img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.girl h3 {
+    padding: 15px 15px 10px;
+    font-size: 20px;
+    color: #ffc72c;
+}
+
+.prices {
+    padding: 0 15px 15px;
+    font-size: 15px;
+}
+
+.prices p {
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.price-label {
+    opacity: 0.7;
+}
+
+.price-value {
+    color: #ffc72c;
+    font-weight: 600;
+}
+
+.location {
+    padding: 10px 15px;
+    border-top: 1px solid #222;
+    font-size: 14px;
+    opacity: 0.8;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* bottom model menu */
+#modelMenu {
+    position: fixed;
+    /*bottom: 0;*/
+    left: 0;
+    right: 0;
+    background: linear-gradient(90deg, #ff0055, #ff3366);
+    padding: 15px 20px;
+    text-align: center;
+    z-index: 100;
+    box-shadow: 0 -5px 20px rgba(255,0,85,0.3);
+    animation: pulse 1.5s infinite;
+
+
+    /*transform: translateY(300px);*/
+    transition: all 1s;
+    bottom: -200px;
+}
+
+#modelMenu p {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+#modelMenu a {
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+#modelMenu a:hover {
+    background: #000;
+    color: white;
+    transform: scale(1.05);
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 -5px 20px rgba(255,0,85,0.3); }
+    50% { box-shadow: 0 -5px 25px rgba(255,0,85,0.5); }
+    100% { box-shadow: 0 -5px 20px rgba(255,0,85,0.3); }
+}
+
+footer {
+    padding: 60px 20px 130px;
+    text-align: center;
+    opacity: 0.7;
+    font-size: 14px;
+    border-top: 1px solid #222;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .girls {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .description {
+        padding: 20px 15px;
+    }
+}
+
+/* Стили для ссылок внутри параграфов */
+p a {
+    color: #ffc72c;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 199, 44, 0.3);
+    padding: 0 2px;
+    transition: all 0.2s ease;
+}
+
+p a:hover {
+    color: #ffd966;
+    border-bottom-color: #ffc72c;
+    border-bottom-width: 2px;
+}
+
+p a:active {
+    color: #ffb300;
+}
